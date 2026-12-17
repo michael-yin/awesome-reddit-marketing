@@ -48,6 +48,7 @@ This is an unofficial, community-maintained list. It is not affiliated with, end
 - [Reddit Pro](https://www.business.reddit.com/pro) - Reddit's official business tool for tracking keyword and conversation trends, managing a business profile, and measuring performance.
 - [Brand24](https://brand24.com) - An AI-powered social listening tool that tracks Reddit mentions and keywords with sentiment analysis and real-time alerts.
 - [Octolens](https://octolens.com/reddit-monitoring) - Monitors Reddit posts and comments, scores mentions for relevance, sentiment, and intent, and delivers them through Slack, email, webhooks, API, and MCP.
+- [Hearl](https://hearl.org) - Monitors Reddit, X, and Hacker News for posts about a product, filters them with AI, and assigns each one to an owner in a shared team inbox until it is answered.
 
 ## Publishing and Scheduling
 
