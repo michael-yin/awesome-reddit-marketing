@@ -32,6 +32,7 @@ This is an unofficial, community-maintained list. It is not affiliated with, end
 *Workflows that synthesize Reddit discussions into market or customer insight.*
 
 - [`/last30days`](https://github.com/mvanhorn/last30days-skill) - An open-source agent skill that researches recent discussion across Reddit and other public sources, then synthesizes findings for a topic.
+- [RedCopilot](https://redcopilot.certifiedkarma.com/) - An AI chat and hosted read-only MCP server that answers questions about recent Reddit discussion, trending posts, and subreddit activity, with links to the source threads.
 
 ## Social Listening and Monitoring
 
